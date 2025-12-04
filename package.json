@@ -19,6 +19,7 @@
     "vuetify": "^3.10.1"
   },
   "devDependencies": {
+    "@sentry/vite-plugin": "^4.6.1",
     "@vitejs/plugin-vue": "^6.0.1",
     "eslint": "^9.35.0",
     "eslint-config-vuetify": "^4.2.0",
